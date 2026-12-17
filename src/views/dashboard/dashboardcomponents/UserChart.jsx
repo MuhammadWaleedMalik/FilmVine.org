@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 
-const API_URL = import.meta.env.VITE_REACT_APP_API_URL;
+const API_URL = process.env.NEXT_PUBLIC_REACT_APP_API_URL;
 
 const UserStat = () => {
   const [data, setData] = useState([]);

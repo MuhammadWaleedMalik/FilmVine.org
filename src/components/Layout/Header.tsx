@@ -54,7 +54,7 @@ const Header: React.FC = () => {
         link.rel = 'icon';
         document.head.appendChild(link);
       }
-      link.href = websiteInfo.favicon;
+      link.href = '/mariai.png';
     };
 
     setFavicon();

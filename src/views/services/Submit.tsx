@@ -62,7 +62,7 @@ const Submit: React.FC = () => {
     setMessage(null);
 
     try {
-      const res = await fetch(`${import.meta.env.VITE_REACT_APP_API_URL}/api/v1/festival/create`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_REACT_APP_API_URL}/api/v1/festival/create`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

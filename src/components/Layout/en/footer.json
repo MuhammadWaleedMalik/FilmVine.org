@@ -29,8 +29,8 @@
   "contact": {
     "title": "Contact Us",
     "info": [
-      { "type": "mail", "text": "info@weinko.com" },
-      { "type": "phone", "text": "+1-234-567-890" }
+      { "type": "mail", "text": "mariai@info.com" },
+      { "type": "phone", "text": "12345678" }
     ]
   },
   "social": {
